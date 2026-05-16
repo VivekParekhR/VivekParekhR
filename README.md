@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Vivek Parekh <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/></h1>
 
 <p align="center">
-  <strong>Senior Software Engineer | AI-Driven Full Stack Developer | Cloud-Native Architect</strong>
+  <strong>Senior Specialist Software Engineer | AI-Driven Full Stack Developer | Cloud-Native Architect</strong>
 </p>
 
 <p align="center">
