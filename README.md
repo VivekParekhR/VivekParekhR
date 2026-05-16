@@ -65,13 +65,13 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [DotNet Security Basic Concept](https://github.com/VivekParekhR/DotNetSecurityBasicConcept) | JWT authentication with RBAC, refresh tokens, and secure API patterns | .NET Core, C#, SQL Server |
-| [Angular-ECommerce Beta Demo](https://github.com/VivekParekhR/AngularBeta) | Full-featured e-commerce with product management, orders, and analytics | Angular 15+, TypeScript, .NET Core API |
-| [React-HospitalManagement Beta Demo](https://github.com/VivekParekhR/ReactAlpha) | Hospital management system with patient records, appointments, and reports | React, TypeScript, .NET Core API |
-| [AI-CodeReview-Assistant](https://github.com/VivekParekhR/AI-CodeReview-Assistant) | AI-powered code review tool using OpenAI for automated analysis | .NET Core, React, OpenAI API |
-| [ReactNative-ExpenseTracker](https://github.com/VivekParekhR/Expense-Tracker) | Smart expense tracker mobile app with charts and budget insights | React Native, TypeScript |
+| [DotNet_Security_Basic_Concept](./src/DotNet_Security_Basic_Concept_README.md) | JWT authentication with RBAC, refresh tokens, and secure API patterns | .NET Core, C#, SQL Server |
+| [Angular_ECommerce_Beta](./src/Angular_ECommerce_Beta_README.md) | Full-featured e-commerce with product management, orders, and analytics | Angular 15+, TypeScript, .NET Core API |
+| [React_HospitalManagement_Beta](./src/React_HospitalManagement_Beta_README.md) | Hospital management system with patient records, appointments, and reports | React, TypeScript, .NET Core API |
+| [AI_CodeReview_Assistant](./src/AI_CodeReview_Assistant_README.md) | AI-powered code review tool using OpenAI for automated analysis | .NET Core, React, OpenAI API |
+| [ReactNative_ExpenseTracker](./src//ReactNative_ExpenseTrackerREADME.md) | Smart expense tracker mobile app with charts and budget insights | React Native, TypeScript |
 
 ---
-*Note for Recruiters: The source code is maintained privately to safeguard intellectual property. Code walkthroughs and deep-dives are available upon request during formal evaluation reviews.*
+**Note for Recruiters**: The source code is maintained privately to safeguard intellectual property. Code walkthroughs and deep-dives are available upon request during formal evaluation reviews.*
 
 <p align="center"><i><b>"Building scalable solutions today, architecting intelligent systems for tomorrow."</b></i></p>
