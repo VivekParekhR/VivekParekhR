@@ -72,6 +72,6 @@
 | [ReactNative-ExpenseTracker](https://github.com/VivekParekhR/Expense-Tracker) | Smart expense tracker mobile app with charts and budget insights | React Native, TypeScript |
 
 ---
-
+*Note for Recruiters: The source code is maintained privately to safeguard intellectual property. Code walkthroughs and deep-dives are available upon request during formal evaluation reviews.*
 
 <p align="center"><i><b>"Building scalable solutions today, architecting intelligent systems for tomorrow."</b></i></p>
