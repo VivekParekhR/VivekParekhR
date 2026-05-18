@@ -14,7 +14,7 @@ A professional **E-Commerce Management System** built with Angular 15+, showcasi
 
 | SalesReport | InventoryReport 
 |-----------|------------- 
-| ![SalesReport](./src/app/shared/images/Order/SalesReport.png) | ![InventoryReport](./src/app/shared/images/Order/InventoryReport.png)
+| ![SalesReport](./assets/img/angular-ecom/SalesReport.png) | ![InventoryReport](./assets/img/angular-ecom/InventoryReport.png)
 
 
 ---
