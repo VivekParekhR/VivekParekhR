@@ -31,7 +31,7 @@ A comprehensive Hospital Management System built with React and TypeScript, feat
 
 | Dashboard | Patient List | Appointment Calendar |
 |-----------|-------------|---------------------|
-| ![Dashboard](screenshots/dashboard.png) | ![Patients](screenshots/patients.png) | ![Calendar](screenshots/calendar.png) |
+| ![Dashboard](./assets/img/react-hms/dashboard.png) | ![Patients](./assets/img/react-hms/patients.png) | ![Calendar](./assets/img/react-hms/calendar.png) |
 
 ## 🛠️ Tech Stack
 
@@ -104,7 +104,6 @@ React-HospitalMS/
 - **Custom Hooks** — Business logic encapsulated in reusable hooks (`usePatients`, `useAppointments`)
 - **Component Composition** — Small, focused components composed together for complex UIs
 - **Type Safety** — Full TypeScript coverage with strict mode enabled
-
 
 ---
 

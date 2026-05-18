@@ -10,7 +10,13 @@ An AI-powered web application that performs intelligent code reviews — identif
 
 > **Works without an API key!** A built-in demo mode returns realistic review results so you can explore the full UI immediately.
 
-![Demo](https://via.placeholder.com/900x500/0d1117/58a6ff?text=AI+Code+Review+Assistant+Demo)
+Editor View
+![Demo](./frontend//src//asset/images/AI%20Editor.png)
+
+
+History View
+![Demo](./frontend//src//asset/images/AI%20History.png)
+
 
 ---
 
@@ -251,13 +257,12 @@ The application uses a carefully crafted system prompt that instructs the AI to:
 
 | Home — Code Editor | Review Results |
 |---|---|
-| ![Editor](https://via.placeholder.com/400x300/0d1117/58a6ff?text=Code+Editor) | ![Results](https://via.placeholder.com/400x300/0d1117/3fb950?text=Review+Results) |
+| ![Editor](./assets/img/ai-react/Editor.png) | ![Results](./assets/img/ai-react/Review%20Result.png) |
 
 | Review History | Mobile View |
 |---|---|
-| ![History](https://via.placeholder.com/400x300/0d1117/a855f7?text=Review+History) | ![Mobile](https://via.placeholder.com/400x300/0d1117/d29922?text=Mobile+View) |
+| ![History](./assets/img/ai-react/History.png) | ![Mobile](./assets/img/ai-react/mobileview.png) |
 
-  
 ---
 
 ## 👤 Author

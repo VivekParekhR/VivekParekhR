@@ -2,7 +2,20 @@
 
 A professional **E-Commerce Management System** built with Angular 15+, showcasing enterprise-grade architecture patterns including lazy-loaded modules, reactive forms, service-layer abstraction, and a responsive dashboard UI.
 
-![Dashboard Preview](docs/screenshots/dashboard-preview.png)
+## 📸 Screenshots
+
+| ProductList | ProductDetail 
+|-----------|------------- 
+| ![ProductList](./assets/img/angular-ecom/ProductList.png) | ![ProductDetail](./assets/img/angular-ecom/ProductDetail.png)
+
+| OrderList | OrderDetail 
+|-----------|------------- 
+| ![OrderList](./assets/img/angular-ecom/Orderlist.png) | ![OrderDetail](./assets/img/angular-ecom/OrderDetail.png)
+
+| SalesReport | InventoryReport 
+|-----------|------------- 
+| ![SalesReport](./src/app/shared/images/Order/SalesReport.png) | ![InventoryReport](./src/app/shared/images/Order/InventoryReport.png)
+
 
 ---
 
@@ -115,7 +128,6 @@ src/app/
 - **Service abstraction** with Observable-based data layer (ready for REST API integration)
 - **Interceptor pattern** for cross-cutting concerns (auth, logging)
 
-
 ---
 
 ## 👤 Author
@@ -135,5 +147,6 @@ Copyright (c) 2026 Vivek. All rights reserved.
 This project and its source code are the exclusive intellectual property of Vivek. Authorized personal viewing on GitHub is permitted strictly for evaluation, peer-review, and educational purposes. 
 
 Unauthorized copying, cloning, downloading, modifying, or distributing of this software via any medium is strictly prohibited. For full legal terms, please refer to the [LICENSE](./LICENSE) file in the root directory.
+
 
 <p align="center"><i><b>"Building scalable solutions today, architecting intelligent systems for tomorrow."</b></i></p>
